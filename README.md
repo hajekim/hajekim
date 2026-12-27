@@ -3,7 +3,7 @@
 🧑🏻‍💻 Haje Kim · Customer Engineer @ Google Cloud 🇰🇷  
 Currently obsessed with agentic AI systems — Gemini, ADK, and making data work smarter.
 
-- 📝 Blog: [hajekim.github.io](https://hajekim.github.io)
+- 📝 Blog: [haje.dev](https://haje.dev)
 - 📫 LinkedIn: [linkedin.com/in/hajekim](https://linkedin.com/in/hajekim/)
 - 🌏 Seoul, South Korea
 
